@@ -134,7 +134,7 @@
   ]
 }
   </script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Atkinson+Hyperlegible&display=swap" rel="stylesheet">
   <title>Command Center de IA Open Source | Command Center de IA Open Source</title>
   <style>
 body { font-family: 'Inter', sans-serif; }
@@ -239,8 +239,8 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
 }
 .module-shell { scroll-margin-top: 5rem; }
 .topic-section { scroll-margin-top: 5rem; }
-.course-meter .inema-bar { margin-top: .75rem; }
-  </style>
+.course-meter .arckhe-bar { margin-top: .75rem; }
+  /* arckhe-reading-controls */html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style>
   <link rel="stylesheet" href="./assets/learn.css">
   
 </head>
@@ -277,14 +277,14 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
         <button type="button" data-arckhe-journey-open class="inline-flex items-center gap-2 px-2 sm:px-3 py-1.5 rounded-lg text-neutral-300 hover:text-neutral-100 transition-colors">
           <span aria-hidden="true">◷</span>
           <span class="hidden lg:inline">Minha jornada</span>
-          <span class="arckhe-journey-badge hidden" data-inema-journey-badge data-count="0" aria-hidden="true"></span>
+          <span class="arckhe-journey-badge hidden" data-arckhe-journey-badge data-count="0" aria-hidden="true"></span>
         </button>
         <div class="relative">
-          <button type="button" class="arckhe-appearance-trigger" data-inema-appearance-toggle="[data-inema-appearance]" aria-expanded="false" aria-label="Aparência">
+          <button type="button" class="arckhe-appearance-trigger" data-arckhe-appearance-toggle="[data-arckhe-appearance]" aria-expanded="false" aria-label="Aparência">
             <span aria-hidden="true">◑</span>
             <span class="hidden lg:inline">Aparência</span>
           </button>
-          <div data-inema-appearance class="arckhe-appearance-pop right-0">
+          <div data-arckhe-appearance class="arckhe-appearance-pop right-0">
   <div class="arckhe-pref-group">
     <span class="arckhe-pref-group__label">Tema</span>
     <div class="arckhe-segment">
@@ -370,7 +370,7 @@ html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   <div class="flex items-center justify-between gap-4 mt-1">
     <span class="text-xs text-neutral-500" data-arckhe-meter-frac>0 de 0</span>
   </div>
-  <div class="arckhe-bar"><div class="arckhe-bar__fill" data-inema-meter-fill></div></div>
+  <div class="arckhe-bar"><div class="arckhe-bar__fill" data-arckhe-meter-fill></div></div>
 </div></div>
     <div class="flex justify-start gap-3 mt-8">
       <a href="curso/trilha1/index.html" class="px-5 py-3 bg-primary text-dark-900 rounded-lg font-semibold hover:bg-yellow-300 transition-colors">Começar pela Trilha 1</a>
@@ -490,8 +490,8 @@ document.addEventListener('keydown', function (e) {
 </script>
 <script src="./assets/learn.js"></script>
 <script>
-if (window.INEMA && typeof window.INEMA.init === 'function') {
-  window.INEMA.init();
+if (window.ARCKHÉ && typeof window.ARCKHÉ.init === 'function') {
+  window.ARCKHÉ.init();
 }
 document.addEventListener('click', function (e) {
   var t = e.target;
@@ -499,7 +499,7 @@ document.addEventListener('click', function (e) {
   var nav = t.closest('nav');
   if (!nav) return;
   var journey = t.closest('[data-arckhe-journey-open]');
-  if (journey && window.INEMA && INEMA.openJourney) {
+  if (journey && window.ARCKHÉ && ARCKHÉ.openJourney) {
     e.preventDefault();
     ARCKHÉ.openJourney();
     return;
@@ -525,7 +525,7 @@ document.addEventListener('click', function (e) {
   ];
   for (var i = 0; i < pairs.length; i++) {
     var btn = t.closest('[' + pairs[i][0] + ']');
-    if (btn && window.INEMA && INEMA.setPref) {
+    if (btn && window.ARCKHÉ && ARCKHÉ.setPref) {
       var raw = btn.getAttribute(pairs[i][0]);
       var key = pairs[i][1];
       var value = key === 'fontScale' || key === 'lineWidth' ? parseInt(raw, 10) : (key === 'leading' ? parseFloat(raw) : raw);
@@ -537,7 +537,7 @@ document.addEventListener('click', function (e) {
   if (theme) {
     var html = document.documentElement;
     var next = html.classList.contains('dark') ? 'claro' : 'arckhe-dark';
-    if (window.INEMA && INEMA.setPref) {
+    if (window.ARCKHÉ && ARCKHÉ.setPref) {
       ARCKHÉ.setPref('theme', next);
     } else {
       html.classList.toggle('dark');
